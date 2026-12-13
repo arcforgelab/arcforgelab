@@ -1,0 +1,49 @@
+name: Refresh the SmartOm activity calendar
+
+on:
+  schedule:
+    - cron: '23 15 * * *' # 00:23 in Yakutsk
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/calendar.mjs'
+      - '.github/workflows/gitlab-calendar.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gitlab-calendar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'arcforgelab/arcforgelab' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Render the public calendar
+        run: node scripts/calendar.mjs "$RUNNER_TEMP/calendar.svg"
+      - uses: actions/checkout@v6
+        with:
+          ref: gitlab-activity
+          path: calendar-output
+      - name: Publish only the SVG when it changes
+        working-directory: calendar-output
+        run: |
+          cp "$RUNNER_TEMP/calendar.svg" calendar.svg
+          git add -- calendar.svg
+          if git diff --cached --quiet -- calendar.svg; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh GitLab calendar" -- calendar.svg
+          git push origin HEAD:refs/heads/gitlab-activity

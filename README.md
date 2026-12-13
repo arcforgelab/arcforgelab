@@ -1,45 +1,31 @@
-<h1 align="center">Hello, I'm  <a href="https://arcforgelab.ru/" target="_blank">ArcForgeLab</a> 
-<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
-<h3 align="center">Administration database student, hackatons participant from Russia 🇷🇺</h3>
+[![Ilya Khristoforov · Senior Software Developer at SmartOm](./assets/under-the-ice.svg)](https://arcforgelab-arcforgelab-ru-727a.twc1.net/en/)
 
-> Hi, I am an ordinary student from Yakutsk who likes to study many things from IT. Now I have completelyimmered myself in Full-stack development and ~~worked a little with Unity~~ ~~started exploring the possibilities of CI/CD~~ studying microservice architecture
+[**SmartOm GitLab ↗**](https://git.graia.ru/arcforgelab)　·　[Portfolio](https://arcforgelab-arcforgelab-ru-727a.twc1.net/en/)　·　[Project map](https://arcforgelab-arcforgelab-ru-727a.twc1.net/en/work/graph/)　·　[Telegram](https://t.me/ArcForgeLab)
 
-## Language and Tools
+I'm **Ilya Khristoforov**, a **Senior Software Developer at SmartOm** in Yakutsk. I design APIs and data models, build backend services, and take them through deployment and production support.
 
-##### Frontend
+## What I do at SmartOm
 
-![ReactJS](https://img.shields.io/badge/ReactJS-212121?style=for-the-badge&logo=react&logoColor=#61DBFB)![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)![Pug](https://img.shields.io/badge/Pug-D4E3D0?style=for-the-badge&logo=pug)![Gulp](https://img.shields.io/badge/gulp-F7F7F7?style=for-the-badge&logo=gulp)
+- **[Graia](https://arcforgelab-arcforgelab-ru-727a.twc1.net/en/work/graia/)** — I built collaborative editing and scheduled publishing for the team wiki. Authors can work on the same draft while readers keep seeing the last published version.
+- **[Hoppo](https://arcforgelab-arcforgelab-ru-727a.twc1.net/en/work/hoppo/)** — I worked on the API and video delivery for a children's platform in the Sakha language. I keyed cached results by viewer and filters, and set up HLS streaming from S3.
+- **[Production monitoring](https://arcforgelab-arcforgelab-ru-727a.twc1.net/en/work/monitoring/)** — I connect metrics, logs and traces to user actions so the team can follow a failed request from the API to a worker or an external service.
 
-##### Backend
+[![SmartOm GitLab activity over the past year](https://raw.githubusercontent.com/arcforgelab/arcforgelab/gitlab-activity/calendar.svg)](https://git.graia.ru/arcforgelab)
 
-![Laravel](https://img.shields.io/badge/Laravel-F34D39?style=for-the-badge&logo=laravel&logoColor=white)[![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)[![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)](https://www.fastify.io/)![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+<sub>Daily event counts from my [public GitLab calendar](https://git.graia.ru/arcforgelab). Company repositories stay on SmartOm's GitLab.</sub>
 
-##### Mobile Dev
+## Public code
 
-![AndroidStudio](https://img.shields.io/badge/Android_Studio-F6F6F6?style=for-the-badge&logo=AndroidStudio)[![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://reactnative.dev/)
+- **[Anti Magick](https://github.com/arcforgelab/anti-magic-mod)** — a Java 21 project with a standalone core and 13 optional integrations. [Release notes](https://github.com/arcforgelab/anti-magic-mod/releases/latest) · [Build and test](https://github.com/arcforgelab/anti-magic-mod#build-and-test)
+- **[Under the Ice](https://github.com/arcforgelab/arcforgelab.ru/tree/feat/under-the-ice/site)** — my bilingual portfolio. Explore the [interactive demos](https://arcforgelab-arcforgelab-ru-727a.twc1.net/en/complex/) or [try losing connectivity during a workout](https://arcforgelab-arcforgelab-ru-727a.twc1.net/en/experiments/chuluu/).
 
-##### Database
+<details>
+<summary><strong>По-русски</strong></summary>
 
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)![SQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+Я Илья Христофоров, старший разработчик в SmartOm. Живу в Якутске. Проектирую API и модели данных, пишу серверную часть, настраиваю выпуск и разбираю сбои после запуска.
 
-##### CI/CD
+В Graia я работал над совместным редактированием и публикацией статей по расписанию. Для «Хоппо» занимался API, кэшированием каталога и доставкой видео на якутском языке. В мониторинге связываю жалобу пользователя с конкретным запросом, фоновым процессом и ответом внешнего сервиса.
 
-[![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://swagger.io/)![Nginx](https://img.shields.io/badge/NGINX-F6F6F6?style=for-the-badge&logo=nginx&logoColor=0D924B)![Docker](https://img.shields.io/badge/Docker-F6F6F6?style=for-the-badge&logo=docker&logoColor=2391E6)
+[Мой профиль в GitLab SmartOm](https://git.graia.ru/arcforgelab) · [Проекты и эксперименты](https://arcforgelab-arcforgelab-ru-727a.twc1.net/ru/) · [Написать в Telegram](https://t.me/ArcForgeLab)
 
-##### Other
-
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)![UNITY](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)[![WPF](https://img.shields.io/badge/WPF-009688?style=for-the-badge&logo=windows&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/desktop/wpf/)[![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/)
-
-##### Apps
-
-[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com/)[![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)](https://visualstudio.microsoft.com/)[![WebStorm](https://img.shields.io/badge/WebStorm-000000?style=for-the-badge&logo=webstorm&logoColor=white)](https://www.jetbrains.com/webstorm/)[![pgAdmin](https://img.shields.io/badge/pgAdmin-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.pgadmin.org/)[![Git Bash](https://img.shields.io/badge/Git_Bash-F05032?style=for-the-badge&logo=git&logoColor=white)](https://gitforwindows.org/)[![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
-
-## OS
-
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)![Windows 10](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-
-## Contact
-
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ArcForgeLab)[![Vkontakte](https://img.shields.io/badge/-Vkontakte-090909?style=for-the-badge&logo=Vk&logoColor=4F7DB3)](https://vk.com/doctor_kirit)
-
-[![ArcForgeLab GitHub stats](https://github-readme-stats.vercel.app/api?username=ArcForgeLab)](https://github.com/anuraghazra/github-readme-stats)
+</details>
