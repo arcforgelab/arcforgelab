@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" role="img" font-family="Arial, 'Liberation Sans', sans-serif" fill="#062441">
 <title>SmartOm · GitLab — 3,652 public events on 180 active days</title>
-<desc>Daily public activity from 1 Jan 2026 to 31 Dec 2026, Yakutsk time. Columns are weeks starting Monday. Darker squares show more events.</desc>
+<desc>Daily public activity from 2 Jan 2026 to 1 Jan 2027, Yakutsk time. Columns are weeks starting Monday. Darker squares show more events.</desc>
 <rect width="960" height="264" rx="16" fill="#f8f6ed"/>
 <g transform="translate(24 15)">
   <circle cx="19" cy="8.5" r="8.5" fill="#fc775a"/>
@@ -29,11 +29,11 @@
 <text x="708.92" y="78">Oct</text>
 <text x="774.66" y="78">Nov</text>
 <text x="856.83" y="78">Dec</text>
+<text x="904" y="78">Jan</text>
 <text x="24" y="100.72">Mon</text>
 <text x="24" y="133.58">Wed</text>
 <text x="24" y="166.45">Fri</text>
 <text x="24" y="199.32">Sun</text>
-<rect x="68" y="138.3" width="13.43" height="13.43" rx="2.7" fill="#dbe6eb"/>
 <rect x="68" y="154.74" width="13.43" height="13.43" rx="2.7" fill="#dbe6eb"/>
 <rect x="68" y="171.17" width="13.43" height="13.43" rx="2.7" fill="#dbe6eb"/>
 <rect x="68" y="187.6" width="13.43" height="13.43" rx="2.7" fill="#dbe6eb"/>
@@ -398,9 +398,10 @@
 <rect x="922.57" y="105.43" width="13.43" height="13.43" rx="2.7" fill="#062441"/>
 <rect x="922.57" y="121.87" width="13.43" height="13.43" rx="2.7" fill="#dbe6eb"/>
 <rect x="922.57" y="138.3" width="13.43" height="13.43" rx="2.7" fill="#dbe6eb"/>
+<rect x="922.57" y="154.74" width="13.43" height="13.43" rx="2.7" fill="#dbe6eb"/>
 </g>
 <g fill="#38566b" font-size="15">
-<text x="24" y="243">Past year&#160;&#160;·&#160;&#160;Updated 31 Dec 2026 (Yakutsk)</text>
+<text x="24" y="243">Past year&#160;&#160;·&#160;&#160;Updated 1 Jan 2027 (Yakutsk)</text>
 <text x="631" y="243" text-anchor="end">Events per day</text><rect x="648" y="231" width="13.5" height="13.5" rx="2.7" fill="#dbe6eb"/><text x="667" y="243">0</text>
 <rect x="692" y="231" width="13.5" height="13.5" rx="2.7" fill="#84D3CB"/><text x="711" y="243">1–4</text>
 <rect x="749" y="231" width="13.5" height="13.5" rx="2.7" fill="#1386DF"/><text x="768" y="243">5–9</text>
